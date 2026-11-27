@@ -1,0 +1,6 @@
+TILUKA BARBER - site
+
+Para publicar: envie esta pasta (ou o arquivo index.html) para Netlify Drop (app.netlify.com/drop), Cloudflare Pages ou Vercel.
+O arquivo index.html e o site completo, com as fotos ja incluidas.
+WhatsApp de agendamento: +55 38 99988-9558
+Instagram: @tiluka_barber
